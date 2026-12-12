@@ -1,0 +1,23 @@
+# mart_arewa
+
+Collaborative project repository maintained with [@azumar](https://github.com/azumar) and [@mahmudmyahaya](https://github.com/mahmudmyahaya).
+
+## Overview
+`mart_arewa` is a collaborative software/project repository built together by **Mahmud Muhammad Yahaya** (`@mahmudmyahaya`) and **Azumar** (`@azumar`).
+
+## Collaborators & Contributions
+* **[@azumar](https://github.com/azumar)** — Repository setup, core application structure (`app/`, `bootstrap/`, `config/`, `database/`, `public/`), and initial commits.
+* **[@mahmudmyahaya](https://github.com/mahmudmyahaya)** — [features design, sub modules design, bug fixes, testing, and documentation contributions in `mart_arewa`].
+
+## Repository Structure
+* `app/` — Core application logic
+* `bootstrap/` — Application bootstrap and initialization files
+* `config/` — Configuration settings
+* `database/` — Database setup and schemas
+* `public/` — Publicly served assets and entry points
+
+## Getting Started
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/azumar/mart_arewa.git](https://github.com/azumar/mart_arewa.git)
+   cd mart_arewa
